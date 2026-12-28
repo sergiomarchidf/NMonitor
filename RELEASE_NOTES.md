@@ -1,0 +1,2 @@
+# NMonitor Beta 0.1.0
+Independent demonstrator. Local fictional facility, draggable lift markers, floor plan upload (PNG/JPEG/WebP), vertical visualization, simulated door/floor/direction/speed/status, configurable simulated signals. Import NSimulator JSON to create multiple mock lifts (names and stop counts). Other engineering parameters are retained in the simulator export but do not yet drive the monitor model. Simulated values are not real telemetry or engineering validation; no real control, cabin communication or LMU connection. Some legacy UI labels remain Italian.

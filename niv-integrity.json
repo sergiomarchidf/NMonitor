@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "files": [
+    {
+      "name": "icon-192.png",
+      "sha256": "cdebea99f594e91e0408180b047429f7f6a7fa4b718f35007f61b1236bffd51e"
+    },
+    {
+      "name": "icon-512.png",
+      "sha256": "113aa3a170bc9132c0443d5d8f2cff8aa8793b1ec4d35d43429039d46ab620bc"
+    },
+    {
+      "name": "index.html",
+      "sha256": "8a167fc3ec5ec0cf8fad01b902d1e4cc57a41a7d9dfc839c4961275f521c1390"
+    },
+    {
+      "name": "logo-symbol.png",
+      "sha256": "cdebea99f594e91e0408180b047429f7f6a7fa4b718f35007f61b1236bffd51e"
+    },
+    {
+      "name": "manifest.webmanifest",
+      "sha256": "77143661d8e6119ff201cc90add55ae69f8575dbc02d679ca5f9df2117d88f06"
+    },
+    {
+      "name": "monitor.js",
+      "sha256": "9eb20e9b4c2d763456454818fce498848f738298e1c6d694d08aa02785b735d9"
+    },
+    {
+      "name": "niv-boot.js",
+      "sha256": "e4a90a2b341baccc6c559ef64691ee40a6e46cc9e196ce587a68260a3e9e25d8"
+    },
+    {
+      "name": "niv-brand.css",
+      "sha256": "6d254f6b24685de8687e887fb8e447305ce6954b75d99e2bcf2aa962be11e06e"
+    },
+    {
+      "name": "niv-core.js",
+      "sha256": "b5d8d74c0a5c757d4931f947165e68f964516fd1cef0418598b00fd241eafa1c"
+    },
+    {
+      "name": "plan.svg",
+      "sha256": "1a89d41418376512a778fb29c621fbbca6d955247d5996dc2eacb39af93e1eef"
+    },
+    {
+      "name": "portal.css",
+      "sha256": "0c221d59baea666d88c055afd7a97fca272d09f28eb21e6fa488aba86eb176fb"
+    }
+  ]
+}

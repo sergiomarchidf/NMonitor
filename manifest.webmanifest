@@ -1,0 +1,1 @@
+{"id": "./", "name": "NMonitor", "short_name": "NMonitor", "start_url": "./", "scope": "./", "display": "standalone", "theme_color": "#10272d", "background_color": "#10272d", "icons": [{"src": "icon-192.png", "type": "image/png", "sizes": "192x192"}, {"src": "icon-512.png", "type": "image/png", "sizes": "512x512"}]}
